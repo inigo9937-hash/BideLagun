@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BideLagun</string>
+    <string name="suite_subtitle">Puntos Morados · Protección Nocturna y Custodia E2EE</string>
+    <string name="privacy_badge">0% Grabación Voz · Cifrado SHA-256 (RGPD Art. 25)</string>
+</resources>
